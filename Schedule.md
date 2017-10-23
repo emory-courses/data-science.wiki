@@ -27,7 +27,7 @@
 |04/11| [Classification Algorithms]() | [ex]() | [quiz 9]() |
 |04/16| [Distributional Semantics]() | [ex]() |  |
 |04/18| [Distributional Semantics]() | [ex]() | [quiz 10]() |
-|04/23| [Project Presentation]() | [ex]() |  |
-|04/25| [Project Presentation]() | [ex]() |  |
-|04/30| [Review Session	]() | [ex]() |  |
+|04/23| Project Presentation |  |  |
+|04/25| Project Presentation |  |  |
+|04/30| Review Session |  |  |
 |05/09| **Final Exam** | [ex]() |  |
