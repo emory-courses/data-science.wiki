@@ -30,4 +30,4 @@
 |04/23| Project Presentation |  |  |
 |04/25| Project Presentation |  |  |
 |04/30| Review Session |  |  |
-|05/09| **Final Exam** | [ex]() |  |
+|05/09| **Final Exam** |  |  |
