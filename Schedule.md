@@ -9,7 +9,7 @@
 |02/07| [Probabilistic Models]() | [ex]() | [quiz 3]() |
 |02/12| [Big Data Analysis]() | [ex]() |  |
 |02/14| [Big Data Analysis]() | [ex]() | [quiz 4]() |
-|02/19| [Data Visualization]() | [ex]() | [hw 2]() |
+|02/19| [Data Visualization]() | [ex]() | [hw 2](Homework-2) |
 |02/21| [Data Visualization]() | [ex]() | [quiz 5]() |
 |02/26| [Language Models]() | [ex]() |  |
 |02/28| [Language Models]() | [ex]() | [quiz 6]() |
