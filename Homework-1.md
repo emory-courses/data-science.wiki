@@ -1,3 +1,3 @@
-# Final Exam Schedule
+# Exam Scheduler
 
 TBA.
