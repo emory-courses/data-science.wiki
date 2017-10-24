@@ -1,1 +1,1 @@
-Welcome to the qtm385 wiki!
+This course teaches theories and techniques commonly used to perform data analysis with text.  
