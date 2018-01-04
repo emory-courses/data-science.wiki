@@ -13,7 +13,7 @@
   * Click the `+` sign at the bottom of the `Project Interpreter` pane.
   * Search for `numpy` and click the `Install Package` button.
 * Create the python package called `src`.
-* Create the python file called [`test_numpy.py`](../../blob/master/src/test_numpy.py) and paste the following code:
+* Create the python file called [`test_numpy.py`](../blob/master/src/test_numpy.py) and paste the following code:
 
 ```python
 import numpy as np
