@@ -1,4 +1,4 @@
-#### Practical Approaches to Data Science with Text
+#### Practical Approaches to Data Science
 * [Syllabus](Syllabus)
 * [Schedule](Schedule)
 
