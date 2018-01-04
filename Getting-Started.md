@@ -35,4 +35,4 @@ print(c)
 
 ## Quiz
 
-* Submit `test_numpy.py`:
+* Submit `test_numpy.py`: https://canvas.emory.edu/courses/41979/assignments/101808
