@@ -5,6 +5,7 @@
 ## Python Modules
 
 * [urllib.request](https://docs.python.org/3/library/urllib.request.html)
+* [bibtexparser](https://bibtexparser.readthedocs.io)
 
 # More
 
