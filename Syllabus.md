@@ -21,6 +21,11 @@
 
 ## Notes
 
+* Homework assignments and quizzes are due by the beginning of the class.
+* Assignments must be submitted individually with your original work.
+* Apparent copies from any source (e.g., your colleagues, internet sites) will be referred to the [Emory Honor Council](http://college.emory.edu/home/academic/honor-council/).
+* Late submissions are not accepted for quizzes.
+* Late submissions for homework assignments are accepted with the grading penalty of 15%. Exceptions to this policy will be made only in extraordinary circumstances.
+* Homework assignments and quizzes must be submitted individually with your original work.
+* Apparent copies from any source, including your colleagues and internet sites, will be referred to the [Emory Honor Council](http://college.emory.edu/home/academic/honor-council/).
 * Excuses for exam absence/reschedule and other serious personal events (health, family, personal related, etc.) that affect course performance must be accompanied by a letter from the [Office of Undergraduate Education](http://college.emory.edu/home/administration/office/undergraduate/).
-* Homework assignments and quizzes are due by the beginning of the class. Late submissions are not allowed for quizzes.  Late submissions for homework assignments will be accepted with the grading penalty of 15%, and will not be accepted after the solution is presented. Exceptions to this policy will be made only in extraordinary circumstances.
-* Homework assignments and quizzes must be submitted individually unless they are assigned as group projects. Group discussions are allowed; however, your work must be original. Apparent copies from any source, including your colleagues and internet sites, will be referred to the [Emory Honor Council](http://college.emory.edu/home/academic/honor-council/).
