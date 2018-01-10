@@ -2,7 +2,7 @@
 
 * Class hours and location: MW 2:30pm - 3:45pm, MSC W201.
 * Prerequisites:
-  * Introductory course on Computer Programming (in Python).
+  * Introductory course on Computer Programming (preferably in Python).
   * Introductory course on Probabilities and Statistics.
   
 ## Office Hours
