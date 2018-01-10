@@ -8,7 +8,7 @@
   
 ## Office Hours
 
-* [Jinho Choi](http://mathcs.emory.edu/~choi): MW 12:30pm - 2:15pm, MSC E414.
+* [Jinho Choi](http://mathcs.emory.edu/~choi): MW 12:30pm - 2:30pm, MSC E414.
 * [Gary Lai](http://gary-lai.com): TBA.
 
 ## Grading
