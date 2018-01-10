@@ -4,6 +4,7 @@
 * Prerequisites:
   * Introductory course on Computer Programming (preferably in Python).
   * Introductory course on Probabilities and Statistics.
+  * Introductory course on Calculus.
   
 ## Office Hours
 
