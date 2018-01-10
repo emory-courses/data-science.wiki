@@ -1,15 +1,14 @@
 ## General
 
-* Class hours and location: MW 2:30pm - 3:45pm, TBA.
+* Class hours and location: MW 2:30pm - 3:45pm, MSC W201.
 * Prerequisites:
-  * QTM students - QTM220: Probability and Statistics, QTM385: Data Science Computing.
-  * CS students - CS171: Introduction to Computer Science II, CS224: Discrete Structures.
-
+  * Introductory course on Computer Programming (in Python).
+  * Introductory course on Probabilities and Statistics.
   
 ## Office Hours
 
 * [Jinho Choi](http://mathcs.emory.edu/~choi): MW 12:30pm - 2:30pm, MSC E414.
-* [Gary Lai](http://gary-lai.com): TBA.
+* [Gary Lai](http://gary-lai.com): Th 3:00pm - 5:00pm, MSC E308 (Computer Lab).
 
 ## Grading
 
