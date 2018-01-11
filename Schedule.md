@@ -1,4 +1,4 @@
-|| Topics | Materials | Assign |
+|| Topics | Materials | AMT |
 |:---:|---|---|---|
 |01/17| [Introduction](https://www.slideshare.net/jchoi7s/data-science-introduction-86041676) | [ex](Getting-Started), [ip](../blob/master/doc/getting_started.ipynb) | [hw0](Homework-0) |
 |01/22| [Data Aggregation]() | [ex](Data-Aggregation) |  |
