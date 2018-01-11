@@ -1,6 +1,6 @@
 || Topics | | Assigments |
 |:---:|---|---|---|
-|01/17| [Introduction]() | [ex](Getting-Started) | [hw 0](Getting-Started#homework) |
+|01/17| [Introduction](https://www.slideshare.net/jchoi7s/data-science-introduction-86041676) | [ex](Getting-Started) | [hw 0](Getting-Started#homework) |
 |01/22| [Data Aggregation]() | [ex](Data-Aggregation) |  |
 |01/24| [Data Aggregation]() | [ex](Data-Aggregation) | [hw 1](Homework-1) |
 |01/29| [Statistical Analysis]() | [ex](Statistical-Analysis) |  |
