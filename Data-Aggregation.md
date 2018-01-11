@@ -1,9 +1,3 @@
-## Topics
+## Packages
 
-* Web-APIs
-* Crawling
-* HTML, Wiki
-
-## Quiz
-
-TBA.
+* [requests](http://docs.python-requests.org/en/master/user/quickstart/)
