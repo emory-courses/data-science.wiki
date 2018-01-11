@@ -24,7 +24,7 @@
    r = requests.get('http://www.mathcs.emory.edu/~choi')
    print(r)
    ```
-* Run the program by choosing `[Run -> Run]`.
+* Run the program by clicking `[Run -> Run]`.
 * If you see the following output on the console, your program runs successfully.
    ```
    <Response [200]>
