@@ -1,6 +1,6 @@
-|| Topics | | Assigments |
+|| Topics | Materials | Assignments |
 |:---:|---|---|---|
-|01/17| [Introduction](https://www.slideshare.net/jchoi7s/data-science-introduction-86041676) | [ex](Getting-Started), [py](../blob/master/doc/getting_started.ipynb) | [hw0](Homework-0) |
+|01/17| [Introduction](https://www.slideshare.net/jchoi7s/data-science-introduction-86041676) | [ex](Getting-Started), [ip](../blob/master/doc/getting_started.ipynb) | [hw0](Homework-0) |
 |01/22| [Data Aggregation]() | [ex](Data-Aggregation) |  |
 |01/24| [Data Aggregation]() | [ex](Data-Aggregation) | [hw1](Homework-1) |
 |01/29| [Statistical Analysis]() | [ex](Statistical-Analysis) |  |
