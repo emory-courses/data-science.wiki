@@ -32,6 +32,6 @@ print(r)
 <Response [200]>
 ```
 
-## Notebook
+## Jupiter Notebook
 
 * [`getting_started.ipyn`](../blob/master/doc/getting_started.ipynb)
