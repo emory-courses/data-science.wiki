@@ -21,12 +21,12 @@
 |03/21| Proposal Presentation |  |  |
 |03/26| [Data Visualization]() | [ex](Data-Visualization) |  |
 |03/28| [Data Visualization]() | [ex](Data-Visualization) | [hw 5](Homework-5) |
-|04/02| [Big Data Analysis]() | [ex]() |  |
-|04/04| [Big Data Analysis]() | [ex]() | [quiz 8]() |
-|04/09| [Supervised Learning]() | [ex]() |  |
-|04/11| [Supervised Learning]() | [ex]() | [quiz 9]() |
-|04/16| [Clustering Analysis]() | [ex]() |  |
-|04/18| [Clustering Analysis]() | [ex]() | [quiz 10]() |
+|04/02| [Big Data Analysis]() | [ex](Big-Data-Analysis) |  |
+|04/04| [Big Data Analysis]() | [ex](Big-Data-Analysis) |  |
+|04/09| [Supervised Learning]() | [ex](Supervised-Learning) |  |
+|04/11| [Supervised Learning]() | [ex](Supervised-Learning) |  |
+|04/16| [Clustering Analysis]() | [ex](Clustering-Analysis) |  |
+|04/18| [Clustering Analysis]() | [ex](Clustering-Analysis) |  |
 |04/23| Project Presentation |  |  |
 |04/25| Project Presentation |  |  |
 |04/30| Review Session |  |  |
