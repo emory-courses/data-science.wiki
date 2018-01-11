@@ -16,7 +16,7 @@
   * Open the `Preferences` pane from the menu and search for `Project Interpreter`.
   * Click the `+` sign at the bottom of the `Project Interpreter` pane.
   * Search for `requests` and click the `Install Package` button.
-* Create the python package called `src`.
+* Create a python package called `src`.
 * Create the python file called [`getting_started.py`](../blob/master/src/getting_started.py) and paste the following code:
    ```python
    import requests
