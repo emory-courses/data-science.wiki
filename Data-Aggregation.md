@@ -2,4 +2,4 @@
 
 * [requests](http://docs.python-requests.org) for reading webpages.
 * [beautifulsoup](https://beautiful-soup-4.readthedocs.io) for parsing HTML sources.
-* [re](https://docs.python.org/3.4/library/re.html) for regular expressions.
+* [re](https://docs.python.org/3.6/library/re.html) for regular expressions.
