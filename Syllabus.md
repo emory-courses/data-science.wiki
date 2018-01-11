@@ -18,9 +18,9 @@
 * Final project: 30%.
 * Your work is governed by the [Emory Honor Code](http://catalog.college.emory.edu/academic/policy/honor_code.html) and the [Math/CS SPCA](http://mathcs.emory.edu/spca.php). Honor code violations on any submission will be referred to the [Emory Honor Council](http://college.emory.edu/home/academic/honor-council/).
 
-## Notes
+## Homework
 
-* Homework assignments are due by the beginning of the classes and must be submitted individually with your original work.
+* Assignments are due by the beginning of the classes and must be submitted individually with your original work.
 * Apparent copies from any source (e.g., your colleagues, internet sites) will be referred to the [Emory Honor Council](http://college.emory.edu/home/academic/honor-council/).
 * Late submissions for homework assignments are accepted with the grading penalty of 15%. Exceptions to this policy will be made only in extraordinary circumstances.
 * Homework assignments and quizzes must be submitted individually with your original work.
