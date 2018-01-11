@@ -1,13 +1,16 @@
 ## Python
 
-* Download and install [Python 3](https://www.python.org/downloads/). Make sure to install version `3.x.x`, not `2.x.x`.
+* Install [Python 3.4.x](https://www.python.org/downloads/) or above. Note that Python 2 will not be compatible to this course.
 
 ## PyCharm
 
-* Download and install [PyCharm](https://www.jetbrains.com/pycharm/download/). You can get the professional version for free by applying for the [academic license](https://www.jetbrains.com/student/).
-* Lauch PyCharm and create a new project called `Data-Science`:
+* Install [PyCharm](https://www.jetbrains.com/pycharm/download/). You can get the professional version for free by applying for the [academic license](https://www.jetbrains.com/student/).
+* Lauch PyCharm and create a new project:
    * Select `Pure Python` on the left pane.
+   * Choose (or make) a directory called `data-science`.
    * Choose an interpreter that is `3.4.x` or above.
+   * Click the gear button on the righthand side and select `Create VirtualEnv`. Give `env` as name and choose the `data-science` directory you just created as location.
+   * Click the `Create` button at the bottom.
 * Install `numpy`:
   * Open the `Preferences` pane from the menu and search for `Project Interpreter`.
   * Click the `+` sign at the bottom of the `Project Interpreter` pane.
