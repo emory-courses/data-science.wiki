@@ -1,26 +1,26 @@
 || Topics | | Assigments |
 |:---:|---|---|---|
-|01/17| [Introduction](https://www.slideshare.net/jchoi7s/data-science-introduction-86041676) | [ex](Getting-Started) | [HW0](Homework-0) |
+|01/17| [Introduction](https://www.slideshare.net/jchoi7s/data-science-introduction-86041676) | [ex](Getting-Started) | [HW 0](Homework-0) |
 |01/22| [Data Aggregation]() | [ex](Data-Aggregation) |  |
-|01/24| [Data Aggregation]() | [ex](Data-Aggregation) | [HW1](Homework-1) |
+|01/24| [Data Aggregation]() | [ex](Data-Aggregation) | [HW 1](Homework-1) |
 |01/29| [Statistical Analysis]() | [ex](Statistical-Analysis) |  |
 |01/31| [Statistical Analysis]() | [ex](Statistical-Analysis) |  |
 |02/05| [Data Interpretation]() | [ex](Data-Interpretation) |  |
-|02/07| [Data Interpretation]() | [ex](Data-Interpretation) | [HW2](Homework-2) |
+|02/07| [Data Interpretation]() | [ex](Data-Interpretation) | [HW 2](Homework-2) |
 |02/12| [Text Parsing]() | [ex](Text-Parsing) |  |
 |02/14| [Text Parsing]() | [ex](Text-Parsing) |  |
 |02/19| [Ranking Strategies]() | [ex](Ranking-Strategies) |  |
-|02/21| [Ranking Strategies]() | [ex](Ranking-Strategies) | [HW3](Homework-3) |
+|02/21| [Ranking Strategies]() | [ex](Ranking-Strategies) | [HW 3](Homework-3) |
 |02/26| [Cloud Computing]() | [ex](Cloud-Computing) |  |
 |02/28| [Cloud Computing]() | [ex](Cloud-Computing) |  |
 |03/05| [Crowdsourcing]() | [ex](Crowdsourcing) |  |
-|03/07| [Crowdsourcing]() | [ex](Crowdsourcing) | [HW4](Homework-4) |
+|03/07| [Crowdsourcing]() | [ex](Crowdsourcing) | [HW 4](Homework-4) |
 |03/12| Spring Break |  |  |
 |03/14| Spring Break |  |  |
 |03/19| Proposal Presentation |  |  |
 |03/21| Proposal Presentation |  |  |
 |03/26| [Data Visualization]() | [ex](Data-Visualization) |  |
-|03/28| [Data Visualization]() | [ex](Data-Visualization) | [HW5](Homework-5) |
+|03/28| [Data Visualization]() | [ex](Data-Visualization) | [HW 5](Homework-5) |
 |04/02| [Big Data Analysis]() | [ex](Big-Data-Analysis) |  |
 |04/04| [Big Data Analysis]() | [ex](Big-Data-Analysis) |  |
 |04/09| [Supervised Learning]() | [ex](Supervised-Learning) |  |
