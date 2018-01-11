@@ -31,9 +31,3 @@ print(r)
 ```
 <Response [200]>
 ```
-
-## Quiz
-
-* 
-
-Submit `test_numpy.py`: https://canvas.emory.edu/courses/41979/assignments/101808
