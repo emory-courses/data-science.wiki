@@ -20,6 +20,7 @@
 * Create the python file called [`getting_started.py`](../blob/master/src/getting_started.py) and paste the following code:
    ```python
    import requests
+
    r = requests.get('http://www.mathcs.emory.edu/~choi')
    print(r)
    ```
