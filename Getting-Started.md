@@ -31,3 +31,7 @@ print(r)
 ```
 <Response [200]>
 ```
+
+## Notebook
+
+* [`getting_started.ipyn`](../blob/master/doc/getting_started.ipynb)
