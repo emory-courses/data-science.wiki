@@ -15,4 +15,4 @@
 
 ## Jupiter Notebook
 
-* [data_aggregation.ipynb](../blob/master/doc/data_aggregation.ipynb)
+* [`data_aggregation.ipynb`](../blob/master/doc/data_aggregation.ipynb)
