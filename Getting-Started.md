@@ -42,4 +42,4 @@
    ```bash
    (env) $ jupyter notebook
    ```
-* On the web-browser where it is launched, create a new notebook and followed the steps in [`getting_started.ipyn`](../blob/master/doc/getting_started.ipynb).
+* On the web-browser where it is launched, create a new notebook and followed the steps in [getting_started.ipyn](../blob/master/doc/getting_started.ipynb).
