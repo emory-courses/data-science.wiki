@@ -1,7 +1,7 @@
 ## HTTP
 
 * [Python API](http://docs.python-requests.org).
-* [Session Objects](http://docs.python-requests.org/en/latest/user/advanced/#session-objects).
+* [Session objects](http://docs.python-requests.org/en/latest/user/advanced/#session-objects).
 
 ## HTML Parsing
 
@@ -12,6 +12,10 @@
 * [Python API](https://docs.python.org/3.6/library/re.html)
 * [Tutorial](http://www.regular-expressions.info)
 * [Interface](https://regex101.com)
+
+## JSON
+
+* [Python API](https://docs.python.org/3.6/library/json.html)
 
 ## Jupiter Notebook
 
