@@ -20,5 +20,6 @@
 
 ## Exercises
 
-* [data_aggregation.ipynb](../blob/master/doc/data_aggregation.ipynb)
-* [data_aggregation.py](../blob/master/src/data_aggregation.py)
+* [Jupyter notebook](../blob/master/doc/data_aggregation.ipynb)
+* [Python code](../blob/master/src/data_aggregation.py)
+* [Data](../blob/master/dat/data_aggregation)
