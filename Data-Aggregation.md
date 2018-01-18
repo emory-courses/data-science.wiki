@@ -18,6 +18,7 @@
 * [Python API](https://docs.python.org/3.6/library/json.html)
 * [Viewer](http://jsonviewer.stack.hu)
 
-## Jupiter Notebook
+## Exercises
 
 * [data_aggregation.ipynb](../blob/master/doc/data_aggregation.ipynb)
+* [data_aggregation.py](../blob/master/src/data_aggregation.py)
