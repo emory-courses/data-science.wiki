@@ -4,7 +4,7 @@ Download [`hw1.py`](../blob/master/src/hw/hw1.py).
 
 ## Regular Expressions
 
-Write regular expressions in Python matching the following cases (one expression per case):
+Write regular expressions matching the following cases (one expression per case):
 
 * Phone numbers (e.g., +1(800) 123-4567)
 * Dates (e.g., March 1, 2018)
