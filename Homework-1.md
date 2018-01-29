@@ -57,10 +57,9 @@ Use any code in [`data_aggregation.py`](../blob/master/src/data_aggregation.py) 
 
 ## Submission
 
-Submit the followings to: 
+Submit the followings to: https://canvas.emory.edu/courses/41979/assignments/115326
 
 * `hw1.py`: including the code assigned above.
 * `hw1.pdf`: the report describing your approaches.
 * `course_exam_spring_2018.json`: the output of the schedule extraction.
-
 
