@@ -1,6 +1,6 @@
 ## Preparation
 
-Download [`hw1.py`](../src/hw/hw1.py).
+Download [`hw1.py`](../blob/master/src/hw/hw1.py).
 
 ## Regular Expressions
 
