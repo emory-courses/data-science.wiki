@@ -2,8 +2,8 @@
 |:---:|---|---|---|
 |01/17| [Introduction](https://www.slideshare.net/jchoi7s/data-science-introduction-86041676) | [ex](Getting-Started) | [hw0](Homework-0) |
 |01/22| [Data Aggregation](https://www.slideshare.net/jchoi7s/data-science-data-aggregation) | [ex](Data-Aggregation) |  |
-|01/24| [Data Aggregation](https://www.slideshare.net/jchoi7s/data-science-data-aggregation) | [ex](Data-Aggregation) | [hw1](Homework-1) |
-|01/29| [Statistical Analysis]() | [ex](Statistical-Analysis) |  |
+|01/24| [Data Aggregation](https://www.slideshare.net/jchoi7s/data-science-data-aggregation) | [ex](Data-Aggregation) |  |
+|01/29| [Data Aggregation](https://www.slideshare.net/jchoi7s/data-science-data-aggregation) | [ex](Data-Aggregation) | [hw1](Homework-1) |
 |01/31| [Statistical Analysis]() | [ex](Statistical-Analysis) |  |
 |02/05| [Data Interpretation]() | [ex](Data-Interpretation) |  |
 |02/07| [Data Interpretation]() | [ex](Data-Interpretation) | [hw2](Homework-2) |
