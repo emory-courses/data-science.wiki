@@ -1,4 +1,37 @@
 ## Preparation
 
-Download [cs_courses_2008_2018.csv](../blob/master/dat/cs_courses_2008_2018.csv).
+* Download [`cs_courses_2008_2018.csv`](../blob/master/dat/cs_courses_2008_2018.csv).
+* Download [`hw2.py`](../blob/master/src/hw/hw2.py)..
 
+## Course Trend
+
+Complete the following function in `hw2.py` that takes `course_info` and returns a dictionary where the key is a course ID (e.g., `CS170`) and the value is the likelihood of that course being offered in the Fall and Spring terms; in other words, the value is a tuple of two floats (e.g., (0.4, 0.6)) where the first and the second floats represent the likelihoods of the Fall and Spring terms being offered, respectively.
+
+```python
+def course_trend(course_info):
+    """
+    :param course_info: the output of load_course_info().
+    :return: a dictionary where the key is a course ID and the value is the likelihood of that course being offered in the Fall and Spring terms. 
+    """
+    pass
+```
+
+In your report, describe how you measure the likelihoods.
+
+## Special Topics
+
+Complete the following function in `hw2.py` that takes `course_info` and returns a dictionary where the key is a professor name (e.g., 'Jinho D Choi') and the value is the list of the professor's special graduate courses ranked in descending order.
+
+```python
+def special_topics(course_info):
+    """
+    :param course_info: the output of load_course_info().
+    :return: a dictionary where the key is a professor name (e.g., 'Jinho D Choi') and the value is the professor's
+             special graduate courses excluding research courses ranked in descending order.
+    """
+    pass
+```
+
+In your report, describe how you rank each professor's graduate courses.
+
+## 
