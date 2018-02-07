@@ -34,4 +34,13 @@ def special_topics(course_info):
 
 In your report, describe how you rank each professor's graduate courses.
 
-## 
+## Professor Cluster
+
+## Vector Space Model
+
+Complete the following function in `hw2.py` that that takes `course_info` and creates vectors for all professors with respect to their graduate courses and plot them into a 2D space using t-SNE.
+
+```python
+def vector_plot(course_info):
+    pass
+```
