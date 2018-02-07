@@ -6,7 +6,7 @@
 |01/29| [Data Aggregation](https://www.slideshare.net/jchoi7s/data-science-data-aggregation) | [ex](Data-Aggregation) | [hw1](Homework-1) |
 |01/31| [Data Analysis](../blob/master/doc/data_analysis.ipynb) | [ex](../tree/master/src/data_analysis.py) |  |
 |02/05| [Data Analysis](../blob/master/doc/data_analysis.ipynb) | [ex](../tree/master/src/data_analysis.py) |  |
-|02/07| [Data Interpretation]() | [ex](Data-Interpretation) | [hw2](Homework-2) |
+|02/07| [Data Analysis](../blob/master/doc/data_analysis.ipynb) | [ex](../tree/master/src/data_analysis.py) | [hw2](Homework-2) |
 |02/12| [Text Parsing]() | [ex](Text-Parsing) |  |
 |02/14| [Text Parsing]() | [ex](Text-Parsing) |  |
 |02/19| [Ranking Strategies]() | [ex](Ranking-Strategies) |  |
