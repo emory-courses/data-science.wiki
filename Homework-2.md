@@ -44,3 +44,12 @@ Complete the following function in `hw2.py` that that takes `course_info` and cr
 def vector_plot(course_info):
     pass
 ```
+
+## Submission
+
+Submit the followings to: https://canvas.emory.edu/courses/41979/assignments/118258
+
+* hw1.py: including the code assigned above.
+* hw1.pdf: the report describing your approaches.
+
+
