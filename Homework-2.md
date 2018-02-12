@@ -41,6 +41,12 @@ Complete the following function in `hw2.py` that
 1. takes `course_info`
 2. measures cosine similarities between all pairs of professors
 3. creates a dictionary whose key is a professor name (last name, First name) and the value is a list of pairs where each pair represents (professor name, similarity score to the key professor).
+4. returns the dictionary.
+
+```
+def similarity(course_info):
+    pass
+```
 
 ## Vector Plot
 
