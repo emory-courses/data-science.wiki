@@ -9,12 +9,12 @@
 |02/07| [Data Analysis](../blob/master/doc/data_analysis.ipynb) | [ex](../tree/master/src/data_analysis.py) | [hw2](Homework-2) |
 |02/12| [Text Parsing]() | [ex](Text-Parsing) |  |
 |02/14| [Text Parsing]() | [ex](Text-Parsing) |  |
-|02/19| [Ranking Strategies]() | [ex](Ranking-Strategies) |  |
-|02/21| [Ranking Strategies]() | [ex](Ranking-Strategies) | [hw3](Homework-3) |
+|02/19| [Text Parsing]() | [ex](Text-Parsing) | [hw3](Homework-3) |
+|02/21| [Cloud Computing]() | [ex](Cloud-Computing) |  |
 |02/26| [Cloud Computing]() | [ex](Cloud-Computing) |  |
-|02/28| [Cloud Computing]() | [ex](Cloud-Computing) |  |
+|02/28| [Cloud Computing]() | [ex](Cloud-Computing) | [hw4](Homework-4) |
 |03/05| [Crowdsourcing]() | [ex](Crowdsourcing) |  |
-|03/07| [Crowdsourcing]() | [ex](Crowdsourcing) | [hw4](Homework-4) |
+|03/07| [Crowdsourcing]() | [ex](Crowdsourcing) |  |
 |03/12| Spring Break |  |  |
 |03/14| Spring Break |  |  |
 |03/19| Proposal Presentation |  |  |
