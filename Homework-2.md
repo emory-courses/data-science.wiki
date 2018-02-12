@@ -40,11 +40,16 @@ Complete the following function in `hw2.py` that
 
 1. takes `course_info`
 2. measures cosine similarities between all pairs of professors
-3. creates a dictionary whose key is a professor name (last name, First name) and the value is a list of pairs where each pair represents (professor name, similarity score to the key professor).
+3. creates a dictionary whose key is a professor name (last name, First name) and the value is a list of pairs where each pair represents (another professor name, similarity score between the key professor and another professor).
 4. returns the dictionary.
 
-```
+```python
 def similarity(course_info):
+    """
+    :param course_info: the output of load_course_info().
+    :return: whose key is a professor name (last name, First name) and the value is a list of pairs where each pair 
+            represents (another professor name, similarity score between the key professor and another professor).
+    """
     pass
 ```
 
@@ -67,4 +72,3 @@ Submit the followings to: https://canvas.emory.edu/courses/41979/assignments/118
 
 * hw1.py: including the code assigned above.
 * hw1.pdf: the report describing your approaches.
-
