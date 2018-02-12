@@ -34,9 +34,15 @@ def special_topics(course_info):
 
 In your report, describe how you rank each professor's graduate courses.
 
-## Professor Cluster
+## Similarity
 
-## Vector Space Model
+Complete the following function in `hw2.py` that 
+
+1. takes `course_info`
+2. measures cosine similarities between all pairs of professors
+3. creates a dictionary whose key is a professor name (last name, First name) and the value is a list of pairs where each tuple represents (professor name, similarity score to that professor).
+
+## Vector Plot
 
 Complete the following function in `hw2.py` that that takes `course_info` and creates vectors for all professors with respect to their graduate courses and plot them into a 2D space using t-SNE.
 
@@ -45,11 +51,14 @@ def vector_plot(course_info):
     pass
 ```
 
+Note that t-SNE may produce different results every time you run.
+Include several plots in your reports and explain which ones make sense.
+Also, discard instructors who have not taught any graduate course.
+
 ## Submission
 
 Submit the followings to: https://canvas.emory.edu/courses/41979/assignments/118258
 
 * hw1.py: including the code assigned above.
 * hw1.pdf: the report describing your approaches.
-
 
