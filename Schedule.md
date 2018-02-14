@@ -7,9 +7,9 @@
 |01/31| [Data Analysis](../blob/master/doc/data_analysis.ipynb) | [ex](../tree/master/src/data_analysis.py) |  |
 |02/05| [Data Analysis](../blob/master/doc/data_analysis.ipynb) | [ex](../tree/master/src/data_analysis.py) |  |
 |02/07| [Data Analysis](../blob/master/doc/data_analysis.ipynb) | [ex](../tree/master/src/data_analysis.py) | [hw2](Homework-2) |
-|02/12| [Text Parsing]() | [ex](Text-Parsing) |  |
-|02/14| [Text Parsing]() | [ex](Text-Parsing) |  |
-|02/19| [Text Parsing]() | [ex](Text-Parsing) | [hw3](Homework-3) |
+|02/12| [Text Parsing](../blob/master/doc/nlp_ranking.ipynb) | [ex](../tree/master/src/nlp_ranking.py) |  |
+|02/12| [Text Parsing](../blob/master/doc/nlp_ranking.ipynb) | [ex](../tree/master/src/nlp_ranking.py) |  |
+|02/12| [Text Parsing](../blob/master/doc/nlp_ranking.ipynb) | [ex](../tree/master/src/nlp_ranking.py) | [hw3](Homework-3) |
 |02/21| [Cloud Computing]() | [ex](Cloud-Computing) |  |
 |02/26| [Cloud Computing]() | [ex](Cloud-Computing) |  |
 |02/28| [Cloud Computing]() | [ex](Cloud-Computing) | [hw4](Homework-4) |
