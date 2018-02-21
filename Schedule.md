@@ -9,8 +9,8 @@
 |02/07| [Data Analysis](../blob/master/doc/data_analysis.ipynb) | [ex](../tree/master/src/data_analysis.py) | [hw2](Homework-2) |
 |02/12| [Text Parsing](../blob/master/doc/nlp_ranking.ipynb) | [ex](../tree/master/src/nlp_ranking.py) |  |
 |02/12| [Text Parsing](../blob/master/doc/nlp_ranking.ipynb) | [ex](../tree/master/src/nlp_ranking.py) |  |
-|02/12| [Text Parsing](../blob/master/doc/nlp_ranking.ipynb) | [ex](../tree/master/src/nlp_ranking.py) |  |
-|02/21| [Data Visualization]() | [ex](Data-Visualization) | [hw3](Homework-3) |
+|02/12| [Text Parsing](../blob/master/doc/nlp_ranking.ipynb) | [ex](../tree/master/src/nlp_ranking.py) | [hw3](Homework-3) |
+|02/21| [Data Visualization]() | [ex](Data-Visualization) |  |
 |02/26| [Data Visualization]() | [ex](Data-Visualization) |  |
 |02/28| [Cloud Computing]() | [ex](Cloud-Computing) |  |
 |03/05| [Cloud Computing]() | [ex](Cloud-Computing) |  |
