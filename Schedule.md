@@ -10,11 +10,11 @@
 |02/12| [Text Parsing](../blob/master/doc/nlp_ranking.ipynb) | [ex](../tree/master/src/nlp_ranking.py) |  |
 |02/12| [Text Parsing](../blob/master/doc/nlp_ranking.ipynb) | [ex](../tree/master/src/nlp_ranking.py) |  |
 |02/12| [Text Parsing](../blob/master/doc/nlp_ranking.ipynb) | [ex](../tree/master/src/nlp_ranking.py) | [hw3](Homework-3) |
-|02/21| [Data Visualization]() | [ex](Data-Visualization) |  |
-|02/26| [Data Visualization]() | [ex](Data-Visualization) |  |
+|02/21| [Cloud Computing]() | [ex](Cloud-Computing) |  |
+|02/26| [Cloud Computing]() | [ex](Cloud-Computing) |  |
 |02/28| [Cloud Computing]() | [ex](Cloud-Computing) |  |
-|03/05| [Cloud Computing]() | [ex](Cloud-Computing) |  |
-|03/07| [Cloud Computing]() | [ex](Cloud-Computing) |  |
+|03/05| [Data Visualization]() | [ex](Data-Visualization) |  |
+|03/07| [Data Visualization]() | [ex](Data-Visualization) |  |
 |03/12| Spring Break |  |  |
 |03/14| Spring Break |  |  |
 |03/19| Proposal Presentation |  |  |
