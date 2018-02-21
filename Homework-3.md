@@ -2,7 +2,7 @@
 
 Out of 16,321 entries in [`email_map.tsv`](https://github.com/elitcloud/nlp-ranking/blob/master/dat/email_map.tsv), 2,513 of them show mismatches between the number of authors and email addresses ([`email_mismatch.tsv`](https://github.com/elitcloud/nlp-ranking/blob/master/dat/email_mismatch.tsv)).
 * Write a program that extracts the missing email addresses from the [text files](https://drive.google.com/open?id=16zdXAltl1H8LnXOGT4AIPe9iG8KjKAx5).
-* Update the 3rd column of `email_map.tsv` with the extracted email addresses delimited by `;`.
+* Update the third column of `email_map.tsv` with the extracted email addresses, where the addresses are delimited by `;`.
 
 ## Task 2: Institution Weighting
 
