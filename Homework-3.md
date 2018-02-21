@@ -4,6 +4,7 @@ Out of 16,321 entries in [`email_map.tsv`](https://github.com/elitcloud/nlp-rank
 
 * Write a program that extracts the missing email addresses from the [text files](https://drive.google.com/open?id=16zdXAltl1H8LnXOGT4AIPe9iG8KjKAx5).
 * Update the third column of `email_map.tsv` with the extracted email addresses, where the addresses are delimited by `;`.
+* Prioritize your updates to recent non-workshop publications.
 
 ## Task 2: Institution Weighting
 
