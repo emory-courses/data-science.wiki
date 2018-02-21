@@ -29,4 +29,4 @@ For each publication, weight individual institutions in terms of their contribut
 
 * Submit `hw3.py` including all necessary codes to accomplish the above two tasks.
 * Submit a report describing your approach to make `email_map.tsv` as complete as possible.
-*  
+* https://canvas.emory.edu/courses/41979/assignments/120158
