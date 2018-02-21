@@ -17,10 +17,16 @@ For each publication, weight individual institutions in terms of their contribut
 ## Github Submission
 
 * Create a Github account if you do not have one.
-* Go to the [nlp-ranking](https://github.com/elitcloud/nlp-ranking) repository and fork it by clicking the `Fork` button at the top-right corner.
+* Fork the [`nlp-ranking`](https://github.com/elitcloud/nlp-ranking) repository by clicking the `Fork` button at the top-right corner.
 * Install [Github Desktop](https://desktop.github.com) on your local machine if you have not.
 * Launch Github Desktop and sign in with your Github credentials.
-* Click the `Clone a Repository` button and choose the nlp-ranking repository you just forked.
-* Update `dat/email_map.tsv`, commit your changes to master, and push.
+* Click the `Clone a Repository` button and choose the `nlp-ranking` repository you just forked.
+* Update `dat/email_map.tsv`, commit and push your changes to master.
 * Go to the `nlp-ranking` repository under your account (e.g., https://github.com/jdchoi77/nlp-ranking).
 * Click the `New pull request` button and on the following page, click the `Create pull request` button to make a pull request to `elitcloud/nlp-ranking`.
+
+## Canvas Submission
+
+* Submit `hw3.py` including all necessary codes to accomplish the above two tasks.
+* Submit a report describing your approach to make `email_map.tsv` as complete as possible.
+*  
