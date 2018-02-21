@@ -11,6 +11,7 @@ Out of 16,321 entries in [`email_map.tsv`](https://github.com/elitcloud/nlp-rank
 For each publication, weight individual institutions in terms of their contributions to the publication.
 
 * Write a program that measures the number of times that each institute appears in the email list divided by the total number of email addresses in each publication.
+* Come up with your own weighting scheme that makes sense to you.
 * Make sure to use the top-level domain name.  For instance, given the email list `[jinho@mathcs.emory.edu, choi@emory.edu]`, your program should give `emory.edu:1.0`, not `mathcs.emory.edu:0.5;emory.edu:0.5`.
 * Update the fourth column of `email_map.tsv` with the weights, where the institution and its weight are delimited by `:` and (institution, weight) pairs are delimited by `;`.
 
