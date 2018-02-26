@@ -12,12 +12,16 @@
 * Go to the `Instances` page.
 * Select the instance you just created.
 * Click the `Connect` button and copy the `ssh` command at the bottom.  It should look something like the following:
-   ```bash
+   ```
    ssh -i "jdchoi.pem" ubuntu@ec2-xx-xxx-xx-x.compute-1.amazonaws.com
    ```
-* Open a terminal and go to the directory where your key pair is saved:
-
-
-
-, enter the `ssh` command you just copied.
-
+* Open a terminal and go to the directory where your key pair is saved. Enter the `ssh` command you just copied on the terminal.
+   ```
+   cd /Users/jdchoi/workspace
+   ssh -i jdchoi.pem ubuntu@ec2-xx-xxx-xx-x.compute-1.amazonaws.com
+   ```
+* Say `yes` for the connection (this appears only for the first time).
+   ```
+   Are you sure you want to continue connecting (yes/no)? yes
+   ```
+* If you see a welcome promp
