@@ -1,6 +1,6 @@
 ## Project Overview
 
-1-2 pages (single space, 1 inch margins):
+1 pages (single space, 1 inch margins):
 
 * Title (try to be as catch as possible).
 * List of team members.
