@@ -1,3 +1,18 @@
+## March 21st (Wed)
+
+* Aleksander Hubert, Christine Zhu
+* Yufei Jian
+* Jae Hong Cha, Miles Jones
+* Asher Ades
+
+## March 26th (Mon)
+
+* Anwesha Guha
+* Mark Wang
+* Doris Zhou
+* Konya Badsa
+* Ryan Joye, Pooja Mukund
+
 ## Teams
 
 * Words with Friends: 2
