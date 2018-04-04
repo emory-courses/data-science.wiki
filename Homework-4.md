@@ -37,5 +37,5 @@ Submit a report that includes:
 * Reasoning behind the optimization you made for each clustering algorithm.
 * The main topic of each cluster and sample titles that represent the main topic.
 * The number of papers in each cluster.
-* For each algorithm, the number of papers from "Jinho D. Choi" in every cluster, and predict my primary research topics.
+* For each algorithm, the number of papers from "Jinho D. Choi" in every cluster, and predict his primary research topics with sample titles.
 * Any other interesting findings.
