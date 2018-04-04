@@ -39,3 +39,5 @@ Submit a report that includes:
 * The number of papers in each cluster.
 * For each algorithm, the number of papers from "Jinho D. Choi" in every cluster, and predict his primary research topics with sample titles.
 * Any other interesting findings.
+
+https://canvas.emory.edu/courses/41979/assignments/127373
