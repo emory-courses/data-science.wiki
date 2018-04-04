@@ -13,20 +13,20 @@
 |02/21| [Cloud Computing](../blob/master/doc/cloud_computing.md) | [ex](Cloud-Computing) |  |
 |02/26| [Cloud Computing](../blob/master/doc/cloud_computing.md) | [ex](Cloud-Computing) |  |
 |02/28| [Cloud Computing](../blob/master/doc/cloud_computing.md) | [ex](Cloud-Computing) |  |
-|03/05| [Data Visualization]() | [ex](Data-Visualization) |  |
-|03/07| [Data Visualization]() | [ex](Data-Visualization) |  |
+|03/05| [Data Visualization](../blob/master/doc/data_visualization.ipynb) |  |  |
+|03/07| Water Break |  |  |
 |03/12| Spring Break |  |  |
 |03/14| Spring Break |  |  |
-|03/19| Proposal Presentation |  |  |
-|03/21| Proposal Presentation |  |  |
-|03/26| [Crowdsourcing]() | [ex](Crowdsourcing) |  |
-|03/28| [Crowdsourcing]() | [ex](Crowdsourcing) | [hw5](Homework-5) |
-|04/02| [Big Data Analysis]() | [ex](Big-Data-Analysis) |  |
-|04/04| [Big Data Analysis]() | [ex](Big-Data-Analysis) |  |
-|04/09| [Supervised Learning]() | [ex](Supervised-Learning) |  |
-|04/11| [Supervised Learning]() | [ex](Supervised-Learning) |  |
-|04/16| [Clustering Analysis]() | [ex](Clustering-Analysis) |  |
-|04/18| [Clustering Analysis]() | [ex](Clustering-Analysis) |  |
+|03/19| [Data Visualization](../blob/master/doc/data_visualization.ipynb) |  |  |
+|03/21| [Proposal Presentation](https://github.com/emory-courses/data-science/wiki/Project-Proposal) |  |  |
+|03/26| [Proposal Presentation](https://github.com/emory-courses/data-science/wiki/Project-Proposal) |  |  |
+|03/28| [Vector Space Models](https://www.slideshare.net/jchoi7s/vector-space-models) |  |  |
+|04/02| [Clustering Analysis](https://www.slideshare.net/jchoi7s/vector-space-models) |  |  |
+|04/04| [Gradient Descent](https://www.slideshare.net/jchoi7s/gradient-descent-92878827) |  | [hw4](Homework-4) |
+|04/09| [Gradient Descent](https://www.slideshare.net/jchoi7s/gradient-descent-92878827) |  |  |
+|04/11| [Big Data Analysis]() |  |  |
+|04/16| [Big Data Analysis]() |  |  |
+|04/18| [Big Data Analysis]() |  |  |
 |04/23| Project Presentation |  |  |
 |04/25| Project Presentation |  |  |
 |04/30| Review Session |  |  |
