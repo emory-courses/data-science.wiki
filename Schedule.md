@@ -24,9 +24,9 @@
 |04/02| [Clustering Analysis](https://www.slideshare.net/jchoi7s/vector-space-models) |  |  |
 |04/04| [Gradient Descent](https://www.slideshare.net/jchoi7s/gradient-descent-92878827) |  | [hw4](Homework-4) |
 |04/09| [Gradient Descent](https://www.slideshare.net/jchoi7s/gradient-descent-92878827) |  |  |
-|04/11| [Big Data Analysis]() |  |  |
-|04/16| [Big Data Analysis]() |  |  |
-|04/18| [Big Data Analysis]() |  |  |
+|04/11| [Language Modeling](https://www.slideshare.net/jchoi7s/cs517-language-models) |  |  |
+|04/16| [YouTube Analysis](https://github.com/emory-courses/data-science/blob/master/doc/youtube.ipynb) |  |  |
+|04/18| [YouTube Analysis](https://github.com/emory-courses/data-science/blob/master/doc/youtube.ipynb) |  |  |
 |04/23| Project Presentation |  |  |
 |04/25| Project Presentation |  |  |
 |04/30| Review Session |  |  |
