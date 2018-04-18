@@ -27,7 +27,7 @@
 |04/11| [Language Modeling](https://www.slideshare.net/jchoi7s/cs517-language-models) |  |  |
 |04/16| [YouTube Analysis](https://github.com/emory-courses/data-science/blob/master/doc/youtube.ipynb) |  |  |
 |04/18| [YouTube Analysis](https://github.com/emory-courses/data-science/blob/master/doc/youtube.ipynb) |  |  |
-|04/23| Project Presentation |  |  |
-|04/25| Project Presentation |  |  |
+|04/23| [Project Presentation](Project-Presentations) |  |  |
+|04/25| [Project Presentation](Project-Presentations) |  |  |
 |04/30| Review Session |  |  |
 |05/09| Final Report |  |  |
