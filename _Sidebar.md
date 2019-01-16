@@ -1,6 +1,6 @@
 #### Practical Approaches to Data Science with Text
 * [Syllabus](../blob/master/doc/syllabus.md)
-* [Schedule](../blob/master/doc/schedule)
+* [Schedule](../blob/master/doc/schedule.md)
 
 ### Instructor ###
 * [Jinho D. Choi](http://cs.emory.edu/~choi)
