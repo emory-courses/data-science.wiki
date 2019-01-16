@@ -1,9 +1,9 @@
-#### Practical Approaches to Data Science
-* [Syllabus](Syllabus)
-* [Schedule](Schedule)
+#### Practical Approaches to Data Science with Text
+* [Syllabus](../blob/master/doc/syllabus.md)
+* [Schedule](../blob/master/doc/schedule)
 
 ### Instructor ###
-* [Jinho D. Choi](http://mathcs.emory.edu/~choi)
+* [Jinho D. Choi](http://cs.emory.edu/~choi)
 
 ---
 ![Emory University](http://mathcs.emory.edu/~choi/img/emory-logo-h.png)
